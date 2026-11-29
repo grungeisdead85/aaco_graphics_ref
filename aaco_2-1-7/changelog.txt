@@ -1,0 +1,41 @@
+=== 2.1.6
+* Added item graphics to arming caps and gambesons. Adjusted hatchet and battle axe graphics.
+
+=== 2.1.6
+* Added arming caps to civs (I forgot this too, have mercy on my soul).
+
+=== 2.1.5
+* Added gambesons to civs (I forgot to, forgive me). Fixed numerous small graphical issues.
+
+=== 2.1.2
+* Fixed small graphical issues.
+
+=== 2.1.1
+* Allowed gambesons to be made of leather.
+
+=== 2.1
+* Adjusted weapon and armor stats in line with VWO. Removed leather armor from all civs (to avoid some civs over-using it). Added arming caps as a cloth head armor option. Added gambesons, so your civilians won't pick up padded or layered clothing meant for soldiers.
+
+=== 2.02
+* Made small adjustments to the new civs, which should result in fewer map rejections during world generation.
+
+=== 2.01
+* Slightly adjusted hauberk sprites.
+
+=== 2.0
+* Added visible surcoat variants under and over armor, several chainmail visual variants, 11 new weapons, weapon balance, three new hostile civilizations, one neutral civilization, a new helmet, and new weapon sprites.
+
+=== 1.7
+* Updated weapon stats to the current VWO version. I forgot to use the current one last time. Whoops.
+
+=== 1.6
+* Fixed kobolds and cave animal people tribes not appearing. Gave pikes to the second humans civilization. Gave greatpicks back to goblins. Fixed a small graphical issue with masks.
+
+=== 1.5
+* Updated to work with the Siege Update, and added scale mail armor. Reimplemented heater shields. Many other small changes and improvemens.
+
+=== 1.1
+* The in-between versions have been lost to time. All that need be said is that this is an improvement.
+
+=== 1.0
+* Initial Release.

@@ -1,0 +1,839 @@
+astile_page_creatures
+
+[OBJECT:TILE_PAGE]
+
+[TILE_PAGE:PORTRAIT_DWARF_HELM_SPECTACLE]
+	[FILE:images/dwarf_portrait/dwarf_portrait_helm_spectacle.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_DWARF_HELM_NASAL]
+	[FILE:images/dwarf_portrait/dwarf_portrait_helm_nasal.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_DWARF_HELM_FLATTOP_MASK]
+	[FILE:images/dwarf_portrait/dwarf_portrait_helm_flattop_mask.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+	
+[TILE_PAGE:PORTRAIT_DWARF_HELM_KETTLE]
+	[FILE:images/dwarf_portrait/dwarf_portrait_helm_kettle.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_DWARF_HELM_SLAYER]
+	[FILE:images/dwarf_portrait/dwarf_portrait_helm_slayer.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_DWARF_HELM_COIF]
+	[FILE:images/dwarf_portrait/dwarf_portrait_helm_coif.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+	
+[TILE_PAGE:PORTRAIT_DWARF_HELM_COVERING]
+	[FILE:images/dwarf_portrait/dwarf_portrait_helm_covering.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_DWARF_BODY]
+	[FILE:images/dwarf_portrait/dwarf_portrait_body.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:1536:1152]
+	
+[TILE_PAGE:PORTRAIT_DWARF_CHILD_BODY]
+	[FILE:images/dwarf_portrait/dwarf_portrait_child_body.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:864:576]
+
+[TILE_PAGE:PORTRAIT_DWARF_BABY]
+	[FILE:images/dwarf_portrait/dwarf_portrait_baby.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:288:96]
+
+[TILE_PAGE:PORTRAIT_DWARF_HAIR_FRONT]
+	[FILE:images/dwarf_portrait/dwarf_portrait_hair_front.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:768:1536]
+	
+[TILE_PAGE:PORTRAIT_DWARF_HAIR_CHILD]
+	[FILE:images/dwarf_portrait/dwarf_portrait_hair_child.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:768:1536]
+
+[TILE_PAGE:PORTRAIT_DWARF_HAIR_BACK]
+	[FILE:images/dwarf_portrait/dwarf_portrait_hair_back.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:384:1536]
+	
+[TILE_PAGE:PORTRAIT_DWARF_CHILD_CLOTHING]
+	[FILE:images/dwarf_portrait/dwarf_portrait_child_clothing.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:384:576]
+
+[TILE_PAGE:PORTRAIT_DWARF_CLOTHING_UNDER]
+	[FILE:images/dwarf_portrait/dwarf_portrait_clothing_under.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:96:96]
+
+[TILE_PAGE:PORTRAIT_DWARF_CLOTHING_CAP]
+	[FILE:images/dwarf_portrait/dwarf_portrait_clothing_cap.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:384]
+
+[TILE_PAGE:PORTRAIT_DWARF_CLOTHING_COAT]
+	[FILE:images/dwarf_portrait/dwarf_portrait_clothing_coat.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_DWARF_CLOTHING_VEST]
+	[FILE:images/dwarf_portrait/dwarf_portrait_clothing_vest.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_DWARF_CLOTHING_SHIRT]
+	[FILE:images/dwarf_portrait/dwarf_portrait_clothing_shirt.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_DWARF_CLOTHING_TOGA]
+	[FILE:images/dwarf_portrait/dwarf_portrait_clothing_toga.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_DWARF_CLOTHING_MAIL_SHIRT]
+	[FILE:images/dwarf_portrait/dwarf_portrait_clothing_chainmail.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+	
+[TILE_PAGE:PORTRAIT_DWARF_CLOTHING_SCALEMAIL]
+	[FILE:images/dwarf_portrait/dwarf_portrait_clothing_scalemail.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:480]
+
+[TILE_PAGE:PORTRAIT_DWARF_CLOTHING_LEATHER]
+	[FILE:images/dwarf_portrait/dwarf_portrait_clothing_leather.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:96]
+
+[TILE_PAGE:PORTRAIT_DWARF_CLOTHING_BREASTPLATE]
+	[FILE:images/dwarf_portrait/dwarf_portrait_clothing_breastplate.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:96]
+
+[TILE_PAGE:PORTRAIT_DWARF_CLOTHING_CLOAK]
+	[FILE:images/dwarf_portrait/dwarf_portrait_clothing_cloak.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:480]
+
+[TILE_PAGE:PORTRAIT_DWARF_CLOTHING_CAPE]
+	[FILE:images/dwarf_portrait/dwarf_portrait_clothing_cape.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:576]
+
+[TILE_PAGE:PORTRAIT_DWARF_CLOTHING_VEIL_HEAD]
+	[FILE:images/dwarf_portrait/dwarf_portrait_clothing_headveil.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:288]
+
+[TILE_PAGE:PORTRAIT_DWARF_CLOTHING_HOOD]
+	[FILE:images/dwarf_portrait/dwarf_portrait_clothing_hood.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:288]
+
+[TILE_PAGE:PORTRAIT_DWARF_CLOTHING_VEIL_FACE]
+	[FILE:images/dwarf_portrait/dwarf_portrait_clothing_veil.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:192]
+
+[TILE_PAGE:PORTRAIT_DWARF_CLOTHING_HELM]
+	[FILE:images/dwarf_portrait/dwarf_portrait_clothing_helmet.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:288]
+
+[TILE_PAGE:PORTRAIT_DWARF_CLOTHING_TURBAN]
+	[FILE:images/dwarf_portrait/dwarf_portrait_clothing_turban.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:288]
+
+[TILE_PAGE:PORTRAIT_DWARF_CLOTHING_SCARF_HEAD]
+	[FILE:images/dwarf_portrait/dwarf_portrait_clothing_headscarf.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:288]
+
+[TILE_PAGE:PORTRAIT_DWARF_CLOTHING_MASK]
+	[FILE:images/dwarf_portrait/dwarf_portrait_clothing_mask.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:480]
+
+
+
+----------
+
+
+
+[TILE_PAGE:PORTRAIT_HUMAN_HELM_SPECTACLE]
+	[FILE:images/human_portrait/human_portrait_helm_spectacle.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_HUMAN_HELM_NASAL]
+	[FILE:images/human_portrait/human_portrait_helm_nasal.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_HUMAN_HELM_FLATTOP_MASK]
+	[FILE:images/human_portrait/human_portrait_helm_flattop_mask.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+	
+[TILE_PAGE:PORTRAIT_HUMAN_HELM_KETTLE]
+	[FILE:images/human_portrait/human_portrait_helm_kettle.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_HUMAN_HELM_SLAYER]
+	[FILE:images/human_portrait/human_portrait_helm_slayer.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_HUMAN_HELM_COIF]
+	[FILE:images/human_portrait/human_portrait_helm_coif.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+	
+[TILE_PAGE:PORTRAIT_HUMAN_HELM_COVERING]
+	[FILE:images/human_portrait/human_portrait_helm_covering.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_HUMAN_BODY]
+	[FILE:images/human_portrait/human_portrait_body.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:1536:1152]
+	
+[TILE_PAGE:PORTRAIT_HUMAN_CHILD_BODY]
+	[FILE:images/human_portrait/human_portrait_child_body.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:864:576]
+
+[TILE_PAGE:PORTRAIT_HUMAN_BABY]
+	[FILE:images/human_portrait/human_portrait_baby.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:288:96]
+
+[TILE_PAGE:PORTRAIT_HUMAN_HAIR_FRONT]
+	[FILE:images/human_portrait/human_portrait_hair_front.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:768:1536]
+	
+[TILE_PAGE:PORTRAIT_HUMAN_HAIR_CHILD]
+	[FILE:images/human_portrait/human_portrait_hair_child.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:288:1536]
+
+[TILE_PAGE:PORTRAIT_HUMAN_HAIR_BACK]
+	[FILE:images/human_portrait/human_portrait_hair_back.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:384:1536]
+	
+[TILE_PAGE:PORTRAIT_HUMAN_CHILD_CLOTHING]
+	[FILE:images/human_portrait/human_portrait_child_clothing.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:384:576]
+
+[TILE_PAGE:PORTRAIT_HUMAN_CLOTHING_UNDER]
+	[FILE:images/human_portrait/human_portrait_clothing_under.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:96:96]
+
+[TILE_PAGE:PORTRAIT_HUMAN_CLOTHING_CAP]
+	[FILE:images/human_portrait/human_portrait_clothing_cap.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:384]
+
+[TILE_PAGE:PORTRAIT_HUMAN_CLOTHING_COAT]
+	[FILE:images/human_portrait/human_portrait_clothing_coat.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_HUMAN_CLOTHING_VEST]
+	[FILE:images/human_portrait/human_portrait_clothing_vest.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_HUMAN_CLOTHING_SHIRT]
+	[FILE:images/human_portrait/human_portrait_clothing_shirt.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_HUMAN_CLOTHING_TOGA]
+	[FILE:images/human_portrait/human_portrait_clothing_toga.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_HUMAN_CLOTHING_MAIL_SHIRT]
+	[FILE:images/human_portrait/human_portrait_clothing_chainmail.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_HUMAN_CLOTHING_LEATHER]
+	[FILE:images/human_portrait/human_portrait_clothing_leather.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:96]
+	
+[TILE_PAGE:PORTRAIT_HUMAN_CLOTHING_SCALEMAIL]
+	[FILE:images/human_portrait/human_portrait_clothing_scalemail.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:480]
+
+[TILE_PAGE:PORTRAIT_HUMAN_CLOTHING_BREASTPLATE]
+	[FILE:images/human_portrait/human_portrait_clothing_breastplate.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:96]
+
+[TILE_PAGE:PORTRAIT_HUMAN_CLOTHING_CLOAK]
+	[FILE:images/human_portrait/human_portrait_clothing_cloak.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:480]
+
+[TILE_PAGE:PORTRAIT_HUMAN_CLOTHING_CAPE]
+	[FILE:images/human_portrait/human_portrait_clothing_cape.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:576]
+
+[TILE_PAGE:PORTRAIT_HUMAN_CLOTHING_VEIL_HEAD]
+	[FILE:images/human_portrait/human_portrait_clothing_headveil.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:288]
+
+[TILE_PAGE:PORTRAIT_HUMAN_CLOTHING_HOOD]
+	[FILE:images/human_portrait/human_portrait_clothing_hood.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:288]
+
+[TILE_PAGE:PORTRAIT_HUMAN_CLOTHING_VEIL_FACE]
+	[FILE:images/human_portrait/human_portrait_clothing_veil.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:192]
+
+[TILE_PAGE:PORTRAIT_HUMAN_CLOTHING_HELM]
+	[FILE:images/human_portrait/human_portrait_clothing_helmet.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:288]
+
+[TILE_PAGE:PORTRAIT_HUMAN_CLOTHING_TURBAN]
+	[FILE:images/human_portrait/human_portrait_clothing_turban.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:288]
+
+[TILE_PAGE:PORTRAIT_HUMAN_CLOTHING_SCARF_HEAD]
+	[FILE:images/human_portrait/human_portrait_clothing_headscarf.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:288]
+
+[TILE_PAGE:PORTRAIT_HUMAN_CLOTHING_MASK]
+	[FILE:images/human_portrait/human_portrait_clothing_mask.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:480]
+
+
+
+----------
+
+
+[TILE_PAGE:PORTRAIT_ELF_HELM_SPECTACLE]
+	[FILE:images/elf_portrait/elf_portrait_helm_spectacle.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_ELF_HELM_NASAL]
+	[FILE:images/elf_portrait/elf_portrait_helm_nasal.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_ELF_HELM_FLATTOP_MASK]
+	[FILE:images/elf_portrait/elf_portrait_helm_flattop_mask.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+	
+[TILE_PAGE:PORTRAIT_ELF_HELM_KETTLE]
+	[FILE:images/elf_portrait/elf_portrait_helm_kettle.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_ELF_HELM_SLAYER]
+	[FILE:images/elf_portrait/elf_portrait_helm_slayer.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_ELF_HELM_COIF]
+	[FILE:images/elf_portrait/elf_portrait_helm_coif.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+	
+[TILE_PAGE:PORTRAIT_ELF_HELM_COVERING]
+	[FILE:images/elf_portrait/elf_portrait_helm_covering.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_ELF_BODY]
+	[FILE:images/elf_portrait/elf_portrait_body.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:1536:1152]
+	
+[TILE_PAGE:PORTRAIT_ELF_CHILD_BODY]
+	[FILE:images/elf_portrait/elf_portrait_child_body.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:864:576]
+
+[TILE_PAGE:PORTRAIT_ELF_BABY]
+	[FILE:images/elf_portrait/elf_portrait_baby.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:288:96]
+
+[TILE_PAGE:PORTRAIT_ELF_HAIR_FRONT]
+	[FILE:images/elf_portrait/elf_portrait_hair_front.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:768:1536]
+	
+[TILE_PAGE:PORTRAIT_ELF_HAIR_CHILD]
+	[FILE:images/elf_portrait/elf_portrait_hair_child.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:288:1536]
+
+[TILE_PAGE:PORTRAIT_ELF_HAIR_BACK]
+	[FILE:images/elf_portrait/elf_portrait_hair_back.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:384:1536]
+	
+[TILE_PAGE:PORTRAIT_ELF_CHILD_CLOTHING]
+	[FILE:images/elf_portrait/elf_portrait_child_clothing.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:384:576]
+
+[TILE_PAGE:PORTRAIT_ELF_CLOTHING_UNDER]
+	[FILE:images/elf_portrait/elf_portrait_clothing_under.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:96:96]
+
+[TILE_PAGE:PORTRAIT_ELF_CLOTHING_CAP]
+	[FILE:images/elf_portrait/elf_portrait_clothing_cap.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:384]
+
+[TILE_PAGE:PORTRAIT_ELF_CLOTHING_COAT]
+	[FILE:images/elf_portrait/elf_portrait_clothing_coat.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_ELF_CLOTHING_VEST]
+	[FILE:images/elf_portrait/elf_portrait_clothing_vest.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_ELF_CLOTHING_SHIRT]
+	[FILE:images/elf_portrait/elf_portrait_clothing_shirt.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_ELF_CLOTHING_TOGA]
+	[FILE:images/elf_portrait/elf_portrait_clothing_toga.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_ELF_CLOTHING_MAIL_SHIRT]
+	[FILE:images/elf_portrait/elf_portrait_clothing_chainmail.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_ELF_CLOTHING_LEATHER]
+	[FILE:images/elf_portrait/elf_portrait_clothing_leather.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:96]
+	
+[TILE_PAGE:PORTRAIT_ELF_CLOTHING_SCALEMAIL]
+	[FILE:images/elf_portrait/elf_portrait_clothing_scalemail.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:480]
+
+[TILE_PAGE:PORTRAIT_ELF_CLOTHING_BREASTPLATE]
+	[FILE:images/elf_portrait/elf_portrait_clothing_breastplate.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:96]
+
+[TILE_PAGE:PORTRAIT_ELF_CLOTHING_CLOAK]
+	[FILE:images/elf_portrait/elf_portrait_clothing_cloak.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:480]
+
+[TILE_PAGE:PORTRAIT_ELF_CLOTHING_CAPE]
+	[FILE:images/elf_portrait/elf_portrait_clothing_cape.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:576]
+
+[TILE_PAGE:PORTRAIT_ELF_CLOTHING_VEIL_HEAD]
+	[FILE:images/elf_portrait/elf_portrait_clothing_headveil.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:288]
+
+[TILE_PAGE:PORTRAIT_ELF_CLOTHING_HOOD]
+	[FILE:images/elf_portrait/elf_portrait_clothing_hood.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:288]
+
+[TILE_PAGE:PORTRAIT_ELF_CLOTHING_VEIL_FACE]
+	[FILE:images/elf_portrait/elf_portrait_clothing_veil.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:192]
+
+[TILE_PAGE:PORTRAIT_ELF_CLOTHING_HELM]
+	[FILE:images/elf_portrait/elf_portrait_clothing_helmet.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:288]
+
+[TILE_PAGE:PORTRAIT_ELF_CLOTHING_TURBAN]
+	[FILE:images/elf_portrait/elf_portrait_clothing_turban.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:288]
+
+[TILE_PAGE:PORTRAIT_ELF_CLOTHING_SCARF_HEAD]
+	[FILE:images/elf_portrait/elf_portrait_clothing_headscarf.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:288]
+
+[TILE_PAGE:PORTRAIT_ELF_CLOTHING_MASK]
+	[FILE:images/elf_portrait/elf_portrait_clothing_mask.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:480]
+
+
+
+----------
+
+
+[TILE_PAGE:PORTRAIT_GOBLIN_HELM_SPECTACLE]
+	[FILE:images/goblin_portrait/goblin_portrait_helm_spectacle.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_GOBLIN_HELM_NASAL]
+	[FILE:images/goblin_portrait/goblin_portrait_helm_nasal.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_GOBLIN_HELM_FLATTOP_MASK]
+	[FILE:images/goblin_portrait/goblin_portrait_helm_flattop_mask.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+	
+[TILE_PAGE:PORTRAIT_GOBLIN_HELM_KETTLE]
+	[FILE:images/goblin_portrait/goblin_portrait_helm_kettle.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_GOBLIN_HELM_SLAYER]
+	[FILE:images/goblin_portrait/goblin_portrait_helm_slayer.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_GOBLIN_HELM_COIF]
+	[FILE:images/goblin_portrait/goblin_portrait_helm_coif.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+	
+[TILE_PAGE:PORTRAIT_GOBLIN_HELM_COVERING]
+	[FILE:images/goblin_portrait/goblin_portrait_helm_covering.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_GOBLIN_BODY]
+	[FILE:images/goblin_portrait/goblin_portrait_body.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:1536:576]
+	
+[TILE_PAGE:PORTRAIT_GOBLIN_CHILD_BODY]
+	[FILE:images/goblin_portrait/goblin_portrait_child_body.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:960:576]
+
+[TILE_PAGE:PORTRAIT_GOBLIN_BABY]
+	[FILE:images/goblin_portrait/goblin_portrait_baby.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:288:96]
+
+[TILE_PAGE:PORTRAIT_GOBLIN_HAIR_FRONT]
+	[FILE:images/goblin_portrait/goblin_portrait_hair_front.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:768:1536]
+	
+[TILE_PAGE:PORTRAIT_GOBLIN_HAIR_CHILD]
+	[FILE:images/goblin_portrait/goblin_portrait_hair_child.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:192:768]
+
+[TILE_PAGE:PORTRAIT_GOBLIN_HAIR_BACK]
+	[FILE:images/goblin_portrait/goblin_portrait_hair_back.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:384:1536]
+	
+[TILE_PAGE:PORTRAIT_GOBLIN_CHILD_CLOTHING]
+	[FILE:images/goblin_portrait/goblin_portrait_child_clothing.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:384:480]
+
+[TILE_PAGE:PORTRAIT_GOBLIN_CLOTHING_UNDER]
+	[FILE:images/goblin_portrait/goblin_portrait_clothing_under.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:96:96]
+
+[TILE_PAGE:PORTRAIT_GOBLIN_CLOTHING_CAP]
+	[FILE:images/goblin_portrait/goblin_portrait_clothing_cap.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:384]
+
+[TILE_PAGE:PORTRAIT_GOBLIN_CLOTHING_COAT]
+	[FILE:images/goblin_portrait/goblin_portrait_clothing_coat.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:480]
+
+[TILE_PAGE:PORTRAIT_GOBLIN_CLOTHING_VEST]
+	[FILE:images/goblin_portrait/goblin_portrait_clothing_vest.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:480]
+
+[TILE_PAGE:PORTRAIT_GOBLIN_CLOTHING_SHIRT]
+	[FILE:images/goblin_portrait/goblin_portrait_clothing_shirt.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:480]
+
+[TILE_PAGE:PORTRAIT_GOBLIN_CLOTHING_TOGA]
+	[FILE:images/goblin_portrait/goblin_portrait_clothing_toga.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:480]
+
+[TILE_PAGE:PORTRAIT_GOBLIN_CLOTHING_MAIL_SHIRT]
+	[FILE:images/goblin_portrait/goblin_portrait_clothing_chainmail.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:480]
+
+[TILE_PAGE:PORTRAIT_GOBLIN_CLOTHING_LEATHER]
+	[FILE:images/goblin_portrait/goblin_portrait_clothing_leather.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:96]
+	
+[TILE_PAGE:PORTRAIT_GOBLIN_CLOTHING_SCALEMAIL]
+	[FILE:images/goblin_portrait/goblin_portrait_clothing_scalemail.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:480]
+
+[TILE_PAGE:PORTRAIT_GOBLIN_CLOTHING_BREASTPLATE]
+	[FILE:images/goblin_portrait/goblin_portrait_clothing_breastplate.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:96]
+
+[TILE_PAGE:PORTRAIT_GOBLIN_CLOTHING_CLOAK]
+	[FILE:images/goblin_portrait/goblin_portrait_clothing_cloak.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:480]
+
+[TILE_PAGE:PORTRAIT_GOBLIN_CLOTHING_CAPE]
+	[FILE:images/goblin_portrait/goblin_portrait_clothing_cape.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:576]
+
+[TILE_PAGE:PORTRAIT_GOBLIN_CLOTHING_VEIL_HEAD]
+	[FILE:images/goblin_portrait/goblin_portrait_clothing_headveil.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:288]
+
+[TILE_PAGE:PORTRAIT_GOBLIN_CLOTHING_HOOD]
+	[FILE:images/goblin_portrait/goblin_portrait_clothing_hood.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:288]
+
+[TILE_PAGE:PORTRAIT_GOBLIN_CLOTHING_VEIL_FACE]
+	[FILE:images/goblin_portrait/goblin_portrait_clothing_veil.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:192]
+
+[TILE_PAGE:PORTRAIT_GOBLIN_CLOTHING_HELM]
+	[FILE:images/goblin_portrait/goblin_portrait_clothing_helmet.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:288]
+
+[TILE_PAGE:PORTRAIT_GOBLIN_CLOTHING_TURBAN]
+	[FILE:images/goblin_portrait/goblin_portrait_clothing_turban.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:288]
+
+[TILE_PAGE:PORTRAIT_GOBLIN_CLOTHING_SCARF_HEAD]
+	[FILE:images/goblin_portrait/goblin_portrait_clothing_headscarf.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:288]
+
+[TILE_PAGE:PORTRAIT_GOBLIN_CLOTHING_MASK]
+	[FILE:images/goblin_portrait/goblin_portrait_clothing_mask.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:480]
+
+[TILE_PAGE:PORTRAIT_GOBLIN_SKELETON]
+	[FILE:images/goblin_portrait/goblin_portrait_skeleton.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:384:192]
+
+
+
+----------
+
+
+[TILE_PAGE:PORTRAIT_KOBOLD_HELM_SPECTACLE]
+	[FILE:images/kobold_portrait/kobold_portrait_helm_spectacle.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_KOBOLD_HELM_NASAL]
+	[FILE:images/kobold_portrait/kobold_portrait_helm_nasal.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_KOBOLD_HELM_FLATTOP_MASK]
+	[FILE:images/kobold_portrait/kobold_portrait_helm_flattop_mask.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+	
+[TILE_PAGE:PORTRAIT_KOBOLD_HELM_KETTLE]
+	[FILE:images/kobold_portrait/kobold_portrait_helm_kettle.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_KOBOLD_HELM_SLAYER]
+	[FILE:images/kobold_portrait/kobold_portrait_helm_slayer.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_KOBOLD_HELM_COIF]
+	[FILE:images/kobold_portrait/kobold_portrait_helm_coif.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+	
+[TILE_PAGE:PORTRAIT_KOBOLD_HELM_COVERING]
+	[FILE:images/kobold_portrait/kobold_portrait_helm_covering.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:960]
+
+[TILE_PAGE:PORTRAIT_KOBOLD_BODY]
+	[FILE:images/kobold_portrait/kobold_portrait_body.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:1536:1152]
+	
+[TILE_PAGE:PORTRAIT_KOBOLD_CHILD_BODY]
+	[FILE:images/kobold_portrait/kobold_portrait_child_body.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:864:576]
+
+[TILE_PAGE:PORTRAIT_KOBOLD_BABY]
+	[FILE:images/kobold_portrait/kobold_portrait_baby.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:288:96]
+	
+[TILE_PAGE:PORTRAIT_KOBOLD_CHILD_CLOTHING]
+	[FILE:images/kobold_portrait/kobold_portrait_child_clothing.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:384:480]
+
+[TILE_PAGE:PORTRAIT_KOBOLD_CLOTHING_CAP]
+	[FILE:images/kobold_portrait/kobold_portrait_clothing_cap.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:384]
+
+[TILE_PAGE:PORTRAIT_KOBOLD_CLOTHING_COAT]
+	[FILE:images/kobold_portrait/kobold_portrait_clothing_coat.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:480]
+
+[TILE_PAGE:PORTRAIT_KOBOLD_CLOTHING_VEST]
+	[FILE:images/kobold_portrait/kobold_portrait_clothing_vest.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:480]
+
+[TILE_PAGE:PORTRAIT_KOBOLD_CLOTHING_SHIRT]
+	[FILE:images/kobold_portrait/kobold_portrait_clothing_shirt.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:480]
+
+[TILE_PAGE:PORTRAIT_KOBOLD_CLOTHING_TOGA]
+	[FILE:images/kobold_portrait/kobold_portrait_clothing_toga.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:480]
+
+[TILE_PAGE:PORTRAIT_KOBOLD_CLOTHING_MAIL_SHIRT]
+	[FILE:images/kobold_portrait/kobold_portrait_clothing_chainmail.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:480]
+
+[TILE_PAGE:PORTRAIT_KOBOLD_CLOTHING_LEATHER]
+	[FILE:images/kobold_portrait/kobold_portrait_clothing_leather.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:96]
+	
+[TILE_PAGE:PORTRAIT_KOBOLD_CLOTHING_SCALEMAIL]
+	[FILE:images/kobold_portrait/kobold_portrait_clothing_scalemail.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:480]
+
+[TILE_PAGE:PORTRAIT_KOBOLD_CLOTHING_BREASTPLATE]
+	[FILE:images/kobold_portrait/kobold_portrait_clothing_breastplate.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:96]
+
+[TILE_PAGE:PORTRAIT_KOBOLD_CLOTHING_CLOAK]
+	[FILE:images/kobold_portrait/kobold_portrait_clothing_cloak.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:480]
+
+[TILE_PAGE:PORTRAIT_KOBOLD_CLOTHING_CAPE]
+	[FILE:images/kobold_portrait/kobold_portrait_clothing_cape.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:576]
+
+[TILE_PAGE:PORTRAIT_KOBOLD_CLOTHING_VEIL_HEAD]
+	[FILE:images/kobold_portrait/kobold_portrait_clothing_headveil.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:288]
+
+[TILE_PAGE:PORTRAIT_KOBOLD_CLOTHING_HOOD]
+	[FILE:images/kobold_portrait/kobold_portrait_clothing_hood.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:288]
+
+[TILE_PAGE:PORTRAIT_KOBOLD_CLOTHING_VEIL_FACE]
+	[FILE:images/kobold_portrait/kobold_portrait_clothing_veil.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:192]
+
+[TILE_PAGE:PORTRAIT_KOBOLD_CLOTHING_HELM]
+	[FILE:images/kobold_portrait/kobold_portrait_clothing_helmet.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:288]
+
+[TILE_PAGE:PORTRAIT_KOBOLD_CLOTHING_TURBAN]
+	[FILE:images/kobold_portrait/kobold_portrait_clothing_turban.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:288]
+
+[TILE_PAGE:PORTRAIT_KOBOLD_CLOTHING_SCARF_HEAD]
+	[FILE:images/kobold_portrait/kobold_portrait_clothing_headscarf.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:288]
+
+[TILE_PAGE:PORTRAIT_KOBOLD_CLOTHING_MASK]
+	[FILE:images/kobold_portrait/kobold_portrait_clothing_mask.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:672:480]
+
+[TILE_PAGE:PORTRAIT_KOBOLD_SKELETON]
+	[FILE:images/kobold_portrait/kobold_portrait_skeleton.png]
+	[TILE_DIM:96:96]
+	[PAGE_DIM_PIXELS:384:192]

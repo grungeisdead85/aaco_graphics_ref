@@ -1,0 +1,1 @@
+If you want bearded elves, place "elf_portrait_hair_front" in the previous portrait folder.

@@ -1,0 +1,598 @@
+tile_page_creatures
+
+[OBJECT:TILE_PAGE]
+
+[TILE_PAGE:BLANK]
+	[FILE:images/blank.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:32:32]
+
+[TILE_PAGE:CREATURE_SHADOWS]
+	[FILE:images/shadows.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:96]
+
+[TILE_PAGE:BONE_PILE]
+	[FILE:images/bone_pile.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:32:96]
+	
+[TILE_PAGE:STATUES_LAYERED]
+	[FILE:images/creatures_layered_statues.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:32:320]
+
+Dwarf
+
+[TILE_PAGE:DWARF_CAPES_AND_CLOAKS]
+	[FILE:images/dwarf/dwarf_capes_and_cloaks.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:256]
+
+[TILE_PAGE:DWARF_HELM_SPECTACLE]
+	[FILE:images/dwarf/dwarf_helm_spectacle.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+
+[TILE_PAGE:DWARF_HELM_NASAL]
+	[FILE:images/dwarf/dwarf_helm_nasal.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+
+[TILE_PAGE:DWARF_HELM_FLATTOP_MASK]
+	[FILE:images/dwarf/dwarf_helm_flattop_mask.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+	
+[TILE_PAGE:DWARF_HELM_KETTLE]
+	[FILE:images/dwarf/dwarf_helm_kettle.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+
+[TILE_PAGE:DWARF_HELM_SLAYER]
+	[FILE:images/dwarf/dwarf_helm_slayer.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+
+[TILE_PAGE:DWARF_HELM_COIF]
+	[FILE:images/dwarf/dwarf_helm_coif.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+	
+[TILE_PAGE:DWARF_HELM_COVERING]
+	[FILE:images/dwarf/dwarf_helm_covering.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+
+[TILE_PAGE:DWARF_BODY]
+	[FILE:images/dwarf/dwarf_body.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:320:128]
+
+[TILE_PAGE:DWARF_HEAD]
+	[FILE:images/dwarf/dwarf_head.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:288:384]
+
+[TILE_PAGE:DWARF_HAIR_STRAIGHT_BACK]
+	[FILE:images/dwarf/dwarf_hair_straight_back.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:1056]
+
+[TILE_PAGE:DWARF_HAIR_STRAIGHT_FRONT]
+	[FILE:images/dwarf/dwarf_hair_straight_front.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:1056]
+
+[TILE_PAGE:DWARF_HAIR_CURLY_BACK]
+	[FILE:images/dwarf/dwarf_hair_curly_back.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:1056]
+
+[TILE_PAGE:DWARF_HAIR_CURLY_FRONT]
+	[FILE:images/dwarf/dwarf_hair_curly_front.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:1056]
+
+[TILE_PAGE:DWARF_HAIR_BEARD]
+	[FILE:images/dwarf/dwarf_hair_beard.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:544]
+
+[TILE_PAGE:DWARF_HAIR_MOUSTACHE]
+	[FILE:images/dwarf/dwarf_hair_moustache.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:448]
+
+[TILE_PAGE:DWARF_HAIR_SIDEBURNS]
+	[FILE:images/dwarf/dwarf_hair_sideburns.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:448]
+
+[TILE_PAGE:DWARF_CLOTHING_BODY]
+	[FILE:images/dwarf/dwarf_clothing_body.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:1280]
+
+[TILE_PAGE:DWARF_CLOTHING_HEAD]
+	[FILE:images/dwarf/dwarf_clothing_head.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:128:544]
+
+[TILE_PAGE:DWARF_ARMOR_BODY]
+	[FILE:images/dwarf/dwarf_armor_body.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:192:800]
+
+[TILE_PAGE:DWARF_ARMOR_HEAD]
+	[FILE:images/dwarf/dwarf_armor_head.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:544]
+
+[TILE_PAGE:DWARF_WIELDABLES_RIGHT]
+	[FILE:images/dwarf/dwarf_wieldables_right.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:928]
+
+[TILE_PAGE:DWARF_WIELDABLES_LEFT]
+	[FILE:images/dwarf/dwarf_wieldables_left.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:928]
+
+[TILE_PAGE:DWARF_WIELDABLES_TWOHANDED]
+	[FILE:images/dwarf/dwarf_wieldables_twohanded.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:128:928]
+
+Human
+
+[TILE_PAGE:HUMAN_CAPES_AND_CLOAKS]
+	[FILE:images/human/human_capes_and_cloaks.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:256]
+
+[TILE_PAGE:HUMAN_HELM_SPECTACLE]
+	[FILE:images/human/human_helm_spectacle.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+
+[TILE_PAGE:HUMAN_HELM_NASAL]
+	[FILE:images/human/human_helm_nasal.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+
+[TILE_PAGE:HUMAN_HELM_FLATTOP_MASK]
+	[FILE:images/human/human_helm_flattop_mask.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+	
+[TILE_PAGE:HUMAN_HELM_KETTLE]
+	[FILE:images/human/human_helm_kettle.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+
+[TILE_PAGE:HUMAN_HELM_SLAYER]
+	[FILE:images/human/human_helm_slayer.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+
+[TILE_PAGE:HUMAN_HELM_COIF]
+	[FILE:images/human/human_helm_coif.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+	
+[TILE_PAGE:HUMAN_HELM_COVERING]
+	[FILE:images/human/human_helm_covering.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+
+[TILE_PAGE:HUMAN_BODY]
+	[FILE:images/human/human_body.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:320:128]
+
+[TILE_PAGE:HUMAN_HEAD]
+	[FILE:images/human/human_head.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:288:384]
+
+[TILE_PAGE:HUMAN_HAIR_STRAIGHT_BACK]
+	[FILE:images/human/human_hair_straight_back.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:1056]
+
+[TILE_PAGE:HUMAN_HAIR_STRAIGHT_FRONT]
+	[FILE:images/human/human_hair_straight_front.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:1056]
+
+[TILE_PAGE:HUMAN_HAIR_CURLY_BACK]
+	[FILE:images/human/human_hair_curly_back.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:1056]
+
+[TILE_PAGE:HUMAN_HAIR_CURLY_FRONT]
+	[FILE:images/human/human_hair_curly_front.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:1056]
+
+[TILE_PAGE:HUMAN_HAIR_BEARD]
+	[FILE:images/human/human_hair_beard.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:64:544]
+
+[TILE_PAGE:HUMAN_HAIR_MOUSTACHE]
+	[FILE:images/human/human_hair_moustache.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:64:448]
+
+[TILE_PAGE:HUMAN_HAIR_SIDEBURNS]
+	[FILE:images/human/human_hair_sideburns.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:64:448]
+
+[TILE_PAGE:HUMAN_CLOTHING_BODY]
+	[FILE:images/human/human_clothing_body.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:1280]
+
+[TILE_PAGE:HUMAN_CLOTHING_HEAD]
+	[FILE:images/human/human_clothing_head.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:128:544]
+
+[TILE_PAGE:HUMAN_ARMOR_BODY]
+	[FILE:images/human/human_armor_body.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:192:800]
+
+[TILE_PAGE:HUMAN_ARMOR_HEAD]
+	[FILE:images/human/human_armor_head.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:544]
+
+[TILE_PAGE:HUMAN_WIELDABLES_RIGHT]
+	[FILE:images/human/human_wieldables_right.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:928]
+
+[TILE_PAGE:HUMAN_WIELDABLES_LEFT]
+	[FILE:images/human/human_wieldables_left.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:928]
+
+[TILE_PAGE:HUMAN_WIELDABLES_TWOHANDED]
+	[FILE:images/human/human_wieldables_twohanded.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:128:928]
+
+Elf
+
+[TILE_PAGE:ELF_CAPES_AND_CLOAKS]
+	[FILE:images/elf/elf_capes_and_cloaks.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:256]
+
+[TILE_PAGE:ELF_HELM_SPECTACLE]
+	[FILE:images/elf/elf_helm_spectacle.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+
+[TILE_PAGE:ELF_HELM_NASAL]
+	[FILE:images/elf/elf_helm_nasal.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+
+[TILE_PAGE:ELF_HELM_FLATTOP_MASK]
+	[FILE:images/elf/elf_helm_flattop_mask.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+	
+[TILE_PAGE:ELF_HELM_KETTLE]
+	[FILE:images/elf/elf_helm_kettle.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+
+[TILE_PAGE:ELF_HELM_SLAYER]
+	[FILE:images/elf/elf_helm_slayer.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+
+[TILE_PAGE:ELF_HELM_COIF]
+	[FILE:images/elf/elf_helm_coif.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+	
+[TILE_PAGE:ELF_HELM_COVERING]
+	[FILE:images/elf/elf_helm_covering.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+
+[TILE_PAGE:ELF_BODY]
+	[FILE:images/elf/elf_body.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:320:128]
+
+[TILE_PAGE:ELF_HEAD]
+	[FILE:images/elf/elf_head.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:288:384]
+
+[TILE_PAGE:ELF_HAIR_STRAIGHT_BACK]
+	[FILE:images/elf/elf_hair_straight_back.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:1056]
+
+[TILE_PAGE:ELF_HAIR_STRAIGHT_FRONT]
+	[FILE:images/elf/elf_hair_straight_front.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:1056]
+
+[TILE_PAGE:ELF_HAIR_CURLY_BACK]
+	[FILE:images/elf/elf_hair_curly_back.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:1056]
+
+[TILE_PAGE:ELF_HAIR_CURLY_FRONT]
+	[FILE:images/elf/elf_hair_curly_front.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:1056]
+
+[TILE_PAGE:ELF_HAIR_BEARD]
+	[FILE:images/elf/elf_hair_beard.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:64:544]
+
+[TILE_PAGE:ELF_HAIR_MOUSTACHE]
+	[FILE:images/elf/elf_hair_moustache.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:64:448]
+
+[TILE_PAGE:ELF_HAIR_SIDEBURNS]
+	[FILE:images/elf/elf_hair_sideburns.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:64:448]
+
+[TILE_PAGE:ELF_CLOTHING_BODY]
+	[FILE:images/elf/elf_clothing_body.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:1280]
+
+[TILE_PAGE:ELF_CLOTHING_HEAD]
+	[FILE:images/elf/elf_clothing_head.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:128:544]
+
+[TILE_PAGE:ELF_ARMOR_BODY]
+	[FILE:images/elf/elf_armor_body.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:192:800]
+
+[TILE_PAGE:ELF_ARMOR_HEAD]
+	[FILE:images/elf/elf_armor_head.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:544]
+
+[TILE_PAGE:ELF_WIELDABLES_RIGHT]
+	[FILE:images/elf/elf_wieldables_right.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:928]
+
+[TILE_PAGE:ELF_WIELDABLES_LEFT]
+	[FILE:images/elf/elf_wieldables_left.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:928]
+
+[TILE_PAGE:ELF_WIELDABLES_TWOHANDED]
+	[FILE:images/elf/elf_wieldables_twohanded.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:128:928]
+
+Goblin
+
+[TILE_PAGE:GOBLIN_CAPES_AND_CLOAKS]
+	[FILE:images/goblin/goblin_capes_and_cloaks.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:256]
+
+[TILE_PAGE:GOBLIN_HELM_SPECTACLE]
+	[FILE:images/goblin/goblin_helm_spectacle.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+
+[TILE_PAGE:GOBLIN_HELM_NASAL]
+	[FILE:images/goblin/goblin_helm_nasal.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+
+[TILE_PAGE:GOBLIN_HELM_FLATTOP_MASK]
+	[FILE:images/goblin/goblin_helm_flattop_mask.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+	
+[TILE_PAGE:GOBLIN_HELM_KETTLE]
+	[FILE:images/goblin/goblin_helm_kettle.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+
+[TILE_PAGE:GOBLIN_HELM_SLAYER]
+	[FILE:images/goblin/goblin_helm_slayer.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+
+[TILE_PAGE:GOBLIN_HELM_COIF]
+	[FILE:images/goblin/goblin_helm_coif.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+	
+[TILE_PAGE:GOBLIN_HELM_COVERING]
+	[FILE:images/goblin/goblin_helm_covering.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+
+[TILE_PAGE:GOBLIN_BODY]
+	[FILE:images/goblin/goblin_body.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:320:128]
+
+[TILE_PAGE:GOBLIN_HEAD]
+	[FILE:images/goblin/goblin_head.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:416:448]
+
+[TILE_PAGE:GOBLIN_HAIR_STRAIGHT_BACK]
+	[FILE:images/goblin/goblin_hair_straight_back.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:1056]
+
+[TILE_PAGE:GOBLIN_HAIR_STRAIGHT_FRONT]
+	[FILE:images/goblin/goblin_hair_straight_front.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:1056]
+
+[TILE_PAGE:GOBLIN_HAIR_CURLY_BACK]
+	[FILE:images/goblin/goblin_hair_curly_back.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:1056]
+
+[TILE_PAGE:GOBLIN_HAIR_CURLY_FRONT]
+	[FILE:images/goblin/goblin_hair_curly_front.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:1056]
+
+[TILE_PAGE:GOBLIN_HAIR_BEARD]
+	[FILE:images/goblin/goblin_hair_beard.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:64:544]
+
+[TILE_PAGE:GOBLIN_HAIR_MOUSTACHE]
+	[FILE:images/goblin/goblin_hair_moustache.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:64:448]
+
+[TILE_PAGE:GOBLIN_HAIR_SIDEBURNS]
+	[FILE:images/goblin/goblin_hair_sideburns.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:64:448]
+
+[TILE_PAGE:GOBLIN_CLOTHING_BODY]
+	[FILE:images/goblin/goblin_clothing_body.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:1280]
+
+[TILE_PAGE:GOBLIN_CLOTHING_HEAD]
+	[FILE:images/goblin/goblin_clothing_head.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:128:544]
+
+[TILE_PAGE:GOBLIN_ARMOR_BODY]
+	[FILE:images/goblin/goblin_armor_body.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:192:800]
+
+[TILE_PAGE:GOBLIN_ARMOR_HEAD]
+	[FILE:images/goblin/goblin_armor_head.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:544]
+
+[TILE_PAGE:GOBLIN_WIELDABLES_RIGHT]
+	[FILE:images/goblin/goblin_wieldables_right.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:928]
+
+[TILE_PAGE:GOBLIN_WIELDABLES_LEFT]
+	[FILE:images/goblin/goblin_wieldables_left.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:928]
+
+[TILE_PAGE:GOBLIN_WIELDABLES_TWOHANDED]
+	[FILE:images/goblin/goblin_wieldables_twohanded.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:128:928]
+
+Kobold
+
+[TILE_PAGE:KOBOLD_CAPES_AND_CLOAKS]
+	[FILE:images/kobold/kobold_capes_and_cloaks.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:256]
+
+[TILE_PAGE:KOBOLD_HELM_SPECTACLE]
+	[FILE:images/kobold/kobold_helm_spectacle.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+
+[TILE_PAGE:KOBOLD_HELM_NASAL]
+	[FILE:images/kobold/kobold_helm_nasal.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+
+[TILE_PAGE:KOBOLD_HELM_FLATTOP_MASK]
+	[FILE:images/kobold/kobold_helm_flattop_mask.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+	
+[TILE_PAGE:KOBOLD_HELM_KETTLE]
+	[FILE:images/kobold/kobold_helm_kettle.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+
+[TILE_PAGE:KOBOLD_HELM_SLAYER]
+	[FILE:images/kobold/kobold_helm_slayer.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+
+[TILE_PAGE:KOBOLD_HELM_COIF]
+	[FILE:images/kobold/kobold_helm_coif.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+	
+[TILE_PAGE:KOBOLD_HELM_COVERING]
+	[FILE:images/kobold/kobold_helm_covering.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:320]
+
+[TILE_PAGE:KOBOLD_BODY]
+	[FILE:images/kobold/kobold_body.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:320:128]
+
+[TILE_PAGE:KOBOLD_HEAD]
+	[FILE:images/kobold/kobold_head.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:416:384]
+
+[TILE_PAGE:KOBOLD_CLOTHING_BODY]
+	[FILE:images/kobold/kobold_clothing_body.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:1280]
+
+[TILE_PAGE:KOBOLD_CLOTHING_HEAD]
+	[FILE:images/kobold/kobold_clothing_head.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:128:544]
+
+[TILE_PAGE:KOBOLD_ARMOR_BODY]
+	[FILE:images/kobold/kobold_armor_body.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:736]
+
+[TILE_PAGE:KOBOLD_ARMOR_HEAD]
+	[FILE:images/kobold/kobold_armor_head.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:96:544]
+
+[TILE_PAGE:KOBOLD_WIELDABLES_RIGHT]
+	[FILE:images/kobold/kobold_wieldables_right.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:928]
+
+[TILE_PAGE:KOBOLD_WIELDABLES_LEFT]
+	[FILE:images/kobold/kobold_wieldables_left.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:224:928]
+
+[TILE_PAGE:KOBOLD_WIELDABLES_TWOHANDED]
+	[FILE:images/kobold/kobold_wieldables_twohanded.png]
+	[TILE_DIM:32:32]
+	[PAGE_DIM_PIXELS:128:928]

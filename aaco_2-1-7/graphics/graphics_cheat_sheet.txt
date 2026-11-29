@@ -1,0 +1,79 @@
+[OBJECT:GRAPHICS]
+
+ ▲ Must exist at the top of every graphics RAW file. Use only once.
+
+[CREATURE_GRAPHICS:JACKO]
+
+ ▲ Specifies which creature's graphics is being defined.
+
+	[LAYER_SET:DEFAULT]
+	
+	 ▲ Specifies which layer set is being defined.
+	
+		[LAYER_GROUP]
+		
+		[LAYER:A:B:X:Y]
+		
+		 ▲ Adds a layer to the layer group.
+			A = Layer name. Should be unique to the layer group.
+			B = Image name, as specified in the tile page RAW.
+			X = Image tile's x-coordinate left to right, starting at 0.
+			Y = Image tile's y-coordinate up to down, starting at 0.
+		
+			[CONDITION_ITEM_WORN:A:B:C:D:D:D]
+			
+			 ▲ Layer is only visible if the creature is wearing a specific item.
+				A = Body part group. Can be either BY_TYPE, BY_CATEGORY, or BY_TOKEN.
+				B = Body part type, category, or token.
+				C = Item type.
+				D = Item name, as specified in the item RAWs. Can be repeated with the : separator for each valid item.
+			 
+			[CONDITION_DYE:A:A:A]
+			
+			 ▲ Layer is only visible if the item is of a specific color. Requires CONDITION_ITEM_WORN.
+				A = Color name. Can be repeated with the : separator for each valid color.
+				
+			[CONDITION_MATERIAL_TYPE:A:B:B:B]
+			
+			 ▲ Layer is only visible if the item is of a specific material. Requires CONDITION_ITEM_WORN.
+				A = Material type.
+				B = Material name, as specified in the item RAWs. Can be repeated with the : separator for each valid item.
+			
+			[CONDITION_MATERIAL_FLAG:A:A:A]
+			
+			 ▲ Layer is only visible if the item has a specific material flag. Requires CONDITION_ITEM_WORN.
+				A = Material flag, as specified in the item RAWs. Can be repeated with the : separator for each valid item.
+				
+			[SHUT_OFF_IF_ITEM_PRESENT:A:B:C:D:D:D]
+			
+			 ▲ Layer is only visible if the specified item is NOT worn. Requires CONDITION_ITEM_WORN.
+				A = Body part group. Can be either BY_TYPE, BY_CATEGORY, or BY_TOKEN.
+				B = Body part type, category, or token.
+				C = Item type.
+				D = Item name, as specified in the item RAWs. Can be repeated with the : separator for each valid item.
+				
+			[CONDITION_SYN_CLASS:A:A:A]
+			
+			 ▲ Layer is only visible if the creature has a specific syndrome.
+				A = Syndrome name. Can be repeated with the : separator for each valid syndrome.
+			
+			[CONDITION_CASTE:A:A:A]
+			
+			 ▲ Layer is only visible if the creature is of a specific caste.
+				A = Caste name. Can be repeated with the : separator for each valid caste.
+				
+			[CONDITION_PROFESSION_CATEGORY:A:A:A]
+			
+			 ▲ Layer is only visible if the creature is of a specific profession.
+				A = Profession name. Can be repeated with the : separator for each valid profession.
+			
+			[CONDITION_TISSUE_LAYER:A:B:C]
+				[TISSUE_MAY_HAVE_COLOR:D:D:D]
+				
+			 ▲ Layer is only visible if the creature has a specific tissue layer.
+				A = Body part group. Can be either BY_TYPE, BY_CATEGORY, or BY_TOKEN.
+				B = Body part type, category, or token.
+				C = Tissue type.
+				D = Color name. Can be repeated with the : separator for each valid color.
+				
+		[END_LAYER_GROUP]

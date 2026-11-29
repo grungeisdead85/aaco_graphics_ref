@@ -1,0 +1,1 @@
+For those who want goblins to have black hair instead of various shades in the purple spectrum.
